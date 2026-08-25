@@ -1,3 +1,4 @@
+<img src="Capa do Projeto.jpg" alt="Capa do Projeto" width="600" />
 # miniguia-estudos-notebooklm
 Projeto prático para a DIO utilizando o Google NotebookLM como ferramenta de aprendizagem ativa em Finanças Pessoais.
 # 📚 Miniguia de Estudos: Finanças Pessoais e Investimentos com NotebookLM
@@ -68,3 +69,4 @@ As fontes abertas selecionadas e enviadas para o NotebookLM foram:
 ## 🛠️ Tecnologias Utilizadas
 * **Google NotebookLM** (Curadoria e Sintetização de Conteúdo por IA)
 * **GitHub** (Documentação e Versionamento)
+* https://notebook.google.com/notebook/e96628a9-64e6-44e9-80b0-f6d973663d77
